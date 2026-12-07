@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>프로젝트 기록 – 홍길동</title>
+  <title>프로젝트 기록 – 땅바옥</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@400;700&display=swap" rel="stylesheet">
@@ -11,13 +11,13 @@
        [학생 작성] css 폴더 안의 style.css 를 이 페이지에 연결하는 영역입니다.
        [学生编写] 把 css 文件夹中的 style.css 连接到这个页面。
        [Sinh viên viết] Liên kết tệp style.css trong thư mục css vào trang này. -->
-
+ <link href="css/style.css" rel="stylesheet">
 </head>
 <body>
 
   <header class="nav">
     <div class="inner">
-      <a class="brand" href="#top" title="맨 위로">&lt;gildong /&gt;</a>
+      <a class="brand" href="#top" title="맨 위로">&lt;DANGBANGOC /&gt;</a>
       <nav class="menu" aria-label="메뉴">
         <a href="#projects">프로젝트</a>
         <a href="#contact">연락</a>
@@ -31,18 +31,18 @@
         <div>
           <span class="tag">프로젝트 기록</span>
           <h1>만든 것을<br>모아 둡니다.</h1>
-          <p>안녕하세요, 신라대학교 컴퓨터공학과 홍길동입니다.
+          <p>안녕하세요, 신라대학교 컴퓨터공학과 땅바옥입니다.
             웹을 배우며 만든 페이지를 이곳에 한 장씩 쌓아 갑니다.</p>
           <div class="btns">
             <a class="btn" href="#projects">프로젝트 보기</a>
-            <a class="btn alt" href="https://github.com/YOUR-ID" target="_blank" rel="noopener">GitHub 가기</a>
+            <a class="btn alt" href="https://github.com/ngocphuc7421-create" target="_blank" rel="noopener">GitHub 가기</a>
           </div>
         </div>
         <dl class="box">
           <div><dt>학교</dt><dd>신라대학교</dd></div>
           <div><dt>전공</dt><dd>컴퓨터공학과</dd></div>
           <div><dt>관심 분야</dt><dd>웹 프론트엔드</dd></div>
-          <div><dt>이메일</dt><dd>hello@example.com</dd></div>
+          <div><dt>이메일</dt><dd>ngocphuc7421@gmail.com</dd></div>
         </dl>
       </div>
     </section>
@@ -59,21 +59,29 @@
          [Sinh viên viết] Tạo khu vực hiển thị dự án (id="projects").
          Gồm tiêu đề, câu hướng dẫn, một hộp trống để chứa nút phân loại (id="filters")
          và một hộp trống để chứa thẻ (id="cards"). Nút và thẻ sẽ do JS điền vào. -->
-
+    <section class="sec projects" id="projects">
+      <div class="inner">
+        <h2>프로젝트</h2>
+        <p class="intro">카트를 누르면 완성된 페이지가 서 탭으로 열립니다.</p>
+        <div
+          class="filters" id="filters" role="group" aria-label="프로젝트 분류"></div>
+          <div class="cards" id="cards"></div>
+          <noscript><p>프로젝트를 보려면 JavaScript를 켜 주세요.</p></noscript>
+        </div>
+    </section>
     <section class="sec contact" id="contact">
       <div class="inner">
-        <div>
           <h2>GitHub 에서 더 보기</h2>
           <p>모든 저장소는 프로필 페이지에서 볼 수 있습니다.</p>
         </div>
-        <a class="btn" href="https://github.com/YOUR-ID" target="_blank" rel="noopener">github.com/YOUR-ID</a>
+        <a class="btn" href="https://github.com/ngocphuc7421-create" target="_blank" rel="noopener">github.com/ngocphuc7421-create</a>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="inner">
-      <span>© 2026 홍길동 · 신라대학교 컴퓨터공학과</span>
+      <span>© 2026 땅바옥 · 신라대학교 컴퓨터공학과</span>
       <span>HTML, CSS, JavaScript 로 만들었습니다.</span>
     </div>
   </footer>
@@ -87,6 +95,6 @@
 
        [Sinh viên viết] Liên kết tệp script.js trong thư mục js vào trang này.
        Đặt ở cuối thẻ body để chương trình chạy sau khi tất cả phần tử trên trang đã được tạo. -->
-
+  <script src="js/script.js"></script>
 </body>
 </html>
